@@ -1,0 +1,60 @@
+{
+  "tickets": [
+    {
+      "id": "TKT-001",
+      "customerName": "Alice Johnson",
+      "customerEmail": "alice@example.com",
+      "subject": "Login Issue",
+      "description": "I cannot login to my account. Getting an error message.",
+      "priority": "HIGH",
+      "status": "OPEN",
+      "createdAt": "2026-02-07T05:30:00.000Z",
+      "updatedAt": "2026-02-07T05:30:00.000Z"
+    },
+    {
+      "id": "TKT-002",
+      "customerName": "Bob Smith",
+      "customerEmail": "bob.smith@company.org",
+      "subject": "Feature Request - Dark Mode",
+      "description": "Would love to see a dark mode option in the settings panel.",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-06T14:20:00.000Z",
+      "updatedAt": "2026-02-07T09:15:00.000Z"
+    },
+    {
+      "id": "TKT-003",
+      "customerName": "Carol Davis",
+      "customerEmail": "carol.d@gmail.com",
+      "subject": "Payment Processing Failed",
+      "description": "My payment was declined but the amount was deducted from my account.",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-07T08:45:00.000Z",
+      "updatedAt": "2026-02-07T07:47:52.113Z"
+    },
+    {
+      "id": "TKT-004",
+      "customerName": "Test User",
+      "customerEmail": "test@example.com",
+      "subject": "API Test Ticket",
+      "description": "Testing the API endpoint",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-07T06:18:12.097Z",
+      "updatedAt": "2026-02-07T06:18:44.669Z"
+    },
+    {
+      "id": "TKT-005",
+      "customerName": "Naman",
+      "customerEmail": "yadak18284@lineacr.com",
+      "subject": "Finance",
+      "description": "Automated Finance CRM failed",
+      "priority": "MEDIUM",
+      "status": "RESOLVED",
+      "createdAt": "2026-02-07T07:28:00.327Z",
+      "updatedAt": "2026-02-07T07:29:45.301Z"
+    }
+  ],
+  "lastId": 5
+}
